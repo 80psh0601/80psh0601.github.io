@@ -30,6 +30,8 @@
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/42e9b57cf0b4805bb6c7dcc796654fbc
 - **꼼돌 골목 문방구** — 할머니 문방구를 키우는 가게 경영
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4309b57cf0b480ea9829d2b700a31dac
+- **꼼돌 술술 털실 풀기** — 톡 누르면 술술 풀리는 털실 퍼즐
+  - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4359b57cf0b480828ef1d6e34432128f
 
 ## 문의
 
