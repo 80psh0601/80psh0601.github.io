@@ -34,6 +34,8 @@
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4359b57cf0b4803ebd0fc8a1a446b61c
 - **꼼돌 술술 털실 풀기** — 톡 누르면 술술 풀리는 털실 퍼즐
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4359b57cf0b480828ef1d6e34432128f
+- **꼼돌 퐁당 낚시터** — 한 손가락으로 겨루는 짜릿한 낚시
+  - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4369b57cf0b4803ca85ccb2f12438f21
 
 ## 문의
 
