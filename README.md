@@ -40,6 +40,8 @@
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4379b57cf0b480e68833e59fefba4b24
 - **꼼돌 또르르 골프** — 당겼다 놓아 쏙 넣는 한 손가락 미니 골프
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_golf/privacy
+- **꼼돌 살금살금 간식 작전** — 길을 그어 몰래 간식을 모으는 잠입 퍼즐
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_snack/privacy
 
 ## 문의
 
