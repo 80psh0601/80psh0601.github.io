@@ -38,6 +38,8 @@
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4369b57cf0b4803ca85ccb2f12438f21
 - **꼼돌 덜컹덜컹 인형뽑기** — 운 말고 실력으로 뽑는 손맛
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4379b57cf0b480e68833e59fefba4b24
+- **꼼돌 또르르 골프** — 당겼다 놓아 쏙 넣는 한 손가락 미니 골프
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_golf/privacy
 
 ## 문의
 
