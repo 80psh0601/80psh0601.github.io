@@ -36,6 +36,8 @@
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4359b57cf0b480828ef1d6e34432128f
 - **꼼돌 퐁당 낚시터** — 한 손가락으로 겨루는 짜릿한 낚시
   - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4369b57cf0b4803ca85ccb2f12438f21
+- **꼼돌 덜컹덜컹 인형뽑기** — 운 말고 실력으로 뽑는 손맛
+  - 개인정보 처리방침: https://superficial-booklet-501.notion.site/4379b57cf0b480e68833e59fefba4b24
 
 ## 문의
 
