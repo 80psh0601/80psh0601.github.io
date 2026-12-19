@@ -42,6 +42,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_golf/privacy
 - **꼼돌 살금살금 간식 작전** — 길을 그어 몰래 간식을 모으는 잠입 퍼즐
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_snack/privacy
+- **꼼돌 두근두근 카드 모험** — 카드로 토라진 친구들을 웃게 만드는 덱 만들기 모험
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_cards/privacy
 
 ## 문의
 
