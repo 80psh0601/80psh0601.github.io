@@ -46,6 +46,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_cards/privacy
 - **꼼돌 갸웃갸웃 탐정** — 단서와 친구들의 말을 맞춰 보는 추리 퍼즐
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_detective/privacy
+- **꼼돌 퐁퐁 눈싸움 대작전** — 던질 곳이 미리 보이는 턴제 눈싸움 전술 퍼즐
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_snowball/privacy
 
 ## 문의
 
