@@ -44,6 +44,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_snack/privacy
 - **꼼돌 두근두근 카드 모험** — 카드로 토라진 친구들을 웃게 만드는 덱 만들기 모험
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_cards/privacy
+- **꼼돌 갸웃갸웃 탐정** — 단서와 친구들의 말을 맞춰 보는 추리 퍼즐
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_detective/privacy
 
 ## 문의
 
