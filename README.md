@@ -52,6 +52,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_escape/privacy
 - **꼼돌 톡톡 젤리 맞추기** — 바꾸고 맞추고 톡톡! 젤리 퍼즐
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_jelly/privacy
+- **꼼돌 사르르 카드 정원** — 카드를 걷으면 꽃이 사르르
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_garden/privacy
 
 ## 문의
 
