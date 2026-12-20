@@ -50,6 +50,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_snowball/privacy
 - **꼼돌 철컥철컥 방탈출** — 서랍을 뒤져 단서를 찾고 자물쇠를 풀어 나가는 방탈출 퍼즐
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_escape/privacy
+- **꼼돌 톡톡 젤리 맞추기** — 바꾸고 맞추고 톡톡! 젤리 퍼즐
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_jelly/privacy
 
 ## 문의
 
