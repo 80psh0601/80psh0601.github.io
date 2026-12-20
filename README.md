@@ -48,6 +48,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_detective/privacy
 - **꼼돌 퐁퐁 눈싸움 대작전** — 던질 곳이 미리 보이는 턴제 눈싸움 전술 퍼즐
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_snowball/privacy
+- **꼼돌 철컥철컥 방탈출** — 서랍을 뒤져 단서를 찾고 자물쇠를 풀어 나가는 방탈출 퍼즐
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_escape/privacy
 
 ## 문의
 
