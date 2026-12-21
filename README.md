@@ -54,6 +54,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_jelly/privacy
 - **꼼돌 사르르 카드 정원** — 카드를 걷으면 꽃이 사르르
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_garden/privacy
+- **꼼돌 쓱싹쓱싹 땅따먹기** — 선을 긋고 돌아오면 내 땅! 숨은 그림을 찾는 땅따먹기 액션
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_land/privacy
 
 ## 문의
 
