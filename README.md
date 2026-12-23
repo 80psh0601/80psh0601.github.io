@@ -66,6 +66,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_paper/privacy
 - **꼼돌 뒤죽박죽 규칙 나라** — 조각을 밀어 규칙을 바꿔요!
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_rules/privacy
+- **꼼돌 찰칵찰칵 사진 탐험** — 숨은 꼼돌들의 귀여운 순간을 찰칵!
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_photo/privacy
 
 ## 문의
 
