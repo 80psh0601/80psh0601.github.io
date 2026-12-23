@@ -60,6 +60,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_castle/privacy
 - **꼼돌 돌돌 뭉치기** — 굴리고 붙이면 뿅 변신!
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_roll/privacy
+- **꼼돌 부릉부릉 배달** — 확 꺾고 부웅, 식기 전에 배달!
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_scooter/privacy
 
 ## 문의
 
