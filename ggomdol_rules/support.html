@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>꼼돌 뒤죽박죽 규칙 나라 지원</title>
+
+<style>
+:root{--bg:#fffaf3;--card:#fff;--ink:#2d2a26;--soft:#6f675e;--line:#eadfce;--accent:#e9795d;--accent-ink:#fff;--th:#fbf1e3}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1a18;--card:#25221f;--ink:#efe9e1;--soft:#b5ab9f;--line:#3b3631;--accent:#f0957c;--accent-ink:#1c1a18;--th:#2e2a26}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:780px;margin:0 auto;padding:20px 18px 64px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between;margin:8px 0 18px}
+.app{display:flex;align-items:center;gap:10px;color:var(--soft);font-weight:600;text-decoration:none}
+.app img{width:36px;height:36px;border-radius:9px}
+.langs{display:flex;gap:6px}
+.langs button{font:inherit;font-size:14px;padding:5px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.langs button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 26px 22px}
+h1{font-size:26px;line-height:1.35;margin:22px 0 8px}
+h2{font-size:20px;margin:34px 0 8px;padding-top:6px}
+h3{font-size:17px;margin:24px 0 6px}
+p,ul{margin:10px 0}
+ul{padding-left:22px}
+li{margin:4px 0}
+a{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0}
+.table{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.55}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:var(--th)}
+footer{color:var(--soft);font-size:13.5px;text-align:center;margin-top:26px}
+footer a{color:var(--soft)}
+@media (max-width:520px){article{padding:2px 16px 16px;border-radius:12px}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<main>
+<header><a class="app" href="./"><span>꼼돌 뒤죽박죽 규칙 나라</span></a><nav class="langs"><button type="button" data-lang="ko" aria-pressed="false">한국어</button><button type="button" data-lang="en" aria-pressed="false">English</button></nav></header>
+<article lang="ko" data-title="꼼돌 뒤죽박죽 규칙 나라 지원">
+<h1>꼼돌 뒤죽박죽 규칙 나라 지원</h1>
+<p>그림 조각을 밀어 규칙을 바꾸는 퍼즐 게임입니다. 6곳에 120판과 날마다 바뀌는 오늘의 판이 있습니다. 기기 홈 화면에는 「꼼돌 규칙」으로 보입니다(한국어가 아닌 기기에서는 「Ggomdol Rules」 등).</p>
+<p>문의: <a href="mailto:80psh0601@gmail.com">80psh0601@gmail.com</a></p>
+<p>개인정보 처리방침: <a href="https://80psh0601.github.io/ggomdol_rules/privacy">https://80psh0601.github.io/ggomdol_rules/privacy</a></p>
+<h2>놀이 방법</h2>
+<ul>
+<li>화면을 밀면 꼼돌이 그쪽으로 한 칸 움직입니다. 누른 채로 있으면 계속 걷고, 먼 칸을 누르면 거기까지 걸어갑니다.</li>
+<li>칠판(=)의 왼쪽(위)에 물건 조각, 오른쪽(아래)에 성질 조각이 끼워지면 규칙이 켜집니다. 조각을 밀어 빼면 꺼집니다.</li>
+<li>지금 켜진 규칙은 화면 위에 그림으로 보입니다. 뜻은 오른쪽 위 책 모양 단추(규칙 도감)에서 봅니다.</li>
+<li>「냠냠」인 것을 꼼돌이 먹으면 이깁니다. 딸기가 아니어도 됩니다.</li>
+<li>오른쪽에 물건 조각을 끼우면 그 물건들이 모두 변신합니다. 빨간 칠판(≠)은 규칙을 끕니다.</li>
+<li>적은 걸음으로 깨면 별을 더 받습니다. 힌트를 쓰면 별은 두 개까지입니다.</li>
+</ul>
+<h2>막혔을 때</h2>
+<ul>
+<li><strong>되돌리기</strong>: 첫 나라에서는 끝없이, 그다음부터는 새로 시작할 때마다 15번입니다. 광고를 보면 20번 더 받고, 처음부터 하면 그냥 다시 15번이 됩니다. 꼼돌이 사라졌을 때 한 번 되돌리기는 언제나 그냥 됩니다.</li>
+<li><strong>힌트</strong>: 지금 모습에서 갈 길을 화살표로 보여 줍니다. 이미 막힌 모습이면 풀 수 있는 때로 되돌려 줍니다. 처음에 3개를 드리고, 다 쓰면 광고를 보고 받습니다. 처음 세 판에서는 그냥 됩니다.</li>
+<li><strong>건너뛰기</strong>: 45초 넘게 풀었거나 힌트를 본 판은 광고를 보고 건너뛸 수 있습니다. 나중에 다시 풀 수 있습니다.</li>
+<li>한 판이 막혀도 그다음 판이 하나 더 열려 있고, 20판 가운데 14판을 깨면 다음 나라가 열립니다.</li>
+</ul>
+<h2>코인과 꾸미기</h2>
+<ul>
+<li>코인은 판을 깨거나 오늘의 판, 하루 선물로 받습니다. 꼼돌 색과 모자를 정해진 값에 살 수 있습니다. 돈으로 살 수 없습니다.</li>
+</ul>
+<h2>광고</h2>
+<ul>
+<li>앱 안에서 돈을 내고 사는 것은 없고 광고만 있습니다. 전체이용가 광고만 나옵니다.</li>
+<li>전면 광고는 판이 끝나고 결과 화면을 떠날 때만 나옵니다. 처음 5판과 처음 4분에는 없고, 직전 광고에서 75초 이상 지났을 때만 나옵니다.</li>
+<li>보상 광고는 원할 때만 봅니다: 힌트, 되돌리기 더 받기, 판 건너뛰기, 코인 2배, 오늘의 선물 더 받기, 코인 받기.</li>
+</ul>
+<h2>자주 묻는 질문</h2>
+<ul>
+<li><strong>소리나 음악, 진동을 끄고 싶어요</strong>: 설정에서 끌 수 있습니다.</li>
+<li><strong>기록을 지우고 싶어요</strong>: 설정 &gt; 기록 모두 지우기. 판별 별, 코인, 힌트, 꾸미기, 안내 기록이 지워지고 되돌릴 수 없습니다.</li>
+<li><strong>이상한 광고가 나왔어요</strong>: 설정 &gt; 이상한 광고 신고하기로 알려 주세요.</li>
+</ul>
+</article>
+<article lang="en" data-title="Ggomdol Rule Land Support">
+<h1>Ggomdol Rule Land Support</h1>
+<p>A puzzle game where you push picture pieces to change the rules. There are 120 levels in 6 places and a new daily level every day. On the home screen the app is called "Ggomdol Rules".</p>
+<p>Contact: <a href="mailto:80psh0601@gmail.com">80psh0601@gmail.com</a></p>
+<p>Privacy policy: <a href="https://80psh0601.github.io/ggomdol_rules/privacy">https://80psh0601.github.io/ggomdol_rules/privacy</a></p>
+<h2>How to play</h2>
+<ul>
+<li>Swipe to move Ggomdol one tile. Keep holding to keep walking, or tap a far tile to walk there.</li>
+<li>When a thing piece sits on the left (top) of a board (=) and a power piece on the right (bottom), the rule turns on. Push a piece out and it turns off.</li>
+<li>The rules that are on are shown as pictures at the top. The book button at the top right explains each one.</li>
+<li>Ggomdol wins by eating anything that is "Yum". It does not have to be a berry.</li>
+<li>Put a thing piece on the right and all those things change into it. A red board (≠) turns a rule off.</li>
+<li>Fewer steps earn more stars. With a hint you can earn up to two stars.</li>
+</ul>
+<h2>When you are stuck</h2>
+<ul>
+<li><strong>Undo</strong>: unlimited in the first place, then 15 each time you start a level. An ad gives 20 more, and restarting gives 15 again for free. Going back one step after Ggomdol disappears is always free.</li>
+<li><strong>Hint</strong>: arrows show the way from where you are now. If the level can no longer be solved, it takes you back to a moment when it can. You start with 3 hints; after that a hint comes with an ad. Hints are free in the first three levels.</li>
+<li><strong>Skip</strong>: after 45 seconds, or after a hint, you can skip a level with an ad and come back to it later.</li>
+<li>One more level is always open past the one you are stuck on, and the next place opens after 14 of 20 levels.</li>
+</ul>
+<h2>Coins and outfits</h2>
+<ul>
+<li>Coins come from levels, the daily level and the daily gift. They buy Ggomdol colors and hats at fixed prices. Coins cannot be bought with money.</li>
+</ul>
+<h2>Ads</h2>
+<ul>
+<li>There are no in-app purchases, only ads, and only ads rated for everyone.</li>
+<li>Full-screen ads appear only when leaving the result screen, never in the first 5 levels or the first 4 minutes, and only 75 seconds or more after the last ad.</li>
+<li>Rewarded ads are always your choice: a hint, more undos, skipping a level, double coins, an extra daily gift and coins.</li>
+</ul>
+<h2>Questions</h2>
+<ul>
+<li><strong>Turn off sound, music or vibration</strong>: in Settings.</li>
+<li><strong>Erase my records</strong>: Settings &gt; Erase all records. Stars, coins, hints, outfits and guide records are erased and cannot be restored.</li>
+<li><strong>I saw a bad ad</strong>: Settings &gt; Report a bad ad.</li>
+</ul>
+</article>
+<footer>GGOMDOL · <a href="https://80psh0601.github.io/">80psh0601.github.io</a></footer>
+</main>
+<script>
+(function(){
+  var langs=[].slice.call(document.querySelectorAll('article[lang]')).map(function(a){return a.lang});
+  if(langs.length<2)return;
+  function show(l){
+    document.querySelectorAll('article[lang]').forEach(function(a){a.hidden=a.lang!==l});
+    document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
+    document.documentElement.lang=l;
+    var t=document.querySelector('article[lang="'+l+'"]').dataset.title;if(t)document.title=t;
+  }
+  document.querySelectorAll('.langs button').forEach(function(b){b.onclick=function(){show(b.dataset.lang);history.replaceState(null,'','#'+b.dataset.lang)}});
+  var h=location.hash.slice(1),q=(new URLSearchParams(location.search)).get('lang');
+  var pick=langs.indexOf(h)>=0?h:langs.indexOf(q)>=0?q:((navigator.language||'').toLowerCase().indexOf('ko')===0?'ko':'en');
+  show(langs.indexOf(pick)>=0?pick:langs[0]);
+})();
+</script>
+</body>
+</html>
