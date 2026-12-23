@@ -56,6 +56,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_garden/privacy
 - **꼼돌 쓱싹쓱싹 땅따먹기** — 선을 긋고 돌아오면 내 땅! 숨은 그림을 찾는 땅따먹기 액션
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_land/privacy
+- **꼼돌 와장창 과자 성** — 흔들고 부수고 친구 구하기
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_castle/privacy
 
 ## 문의
 
