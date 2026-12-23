@@ -64,6 +64,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_scooter/privacy
 - **꼼돌 꼬깃꼬깃 종이 지도** — 접어서 길을 잇는 어려운 퍼즐
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_paper/privacy
+- **꼼돌 뒤죽박죽 규칙 나라** — 조각을 밀어 규칙을 바꿔요!
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_rules/privacy
 
 ## 문의
 
