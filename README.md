@@ -58,6 +58,8 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_land/privacy
 - **꼼돌 와장창 과자 성** — 흔들고 부수고 친구 구하기
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_castle/privacy
+- **꼼돌 돌돌 뭉치기** — 굴리고 붙이면 뿅 변신!
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_roll/privacy
 
 ## 문의
 
