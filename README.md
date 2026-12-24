@@ -68,6 +68,10 @@
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_rules/privacy
 - **꼼돌 찰칵찰칵 사진 탐험** — 숨은 꼼돌들의 귀여운 순간을 찰칵!
   - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_photo/privacy
+- **꼼돌 휙휙 갈고리 탐험** — 걸고, 놓고, 휙! 한 손가락 액션
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_swing/privacy
+- **꼼돌 어제의 나** — 시간을 되감아 나와 힘을 합치는 퍼즐
+  - 개인정보 처리방침: https://80psh0601.github.io/ggomdol_echo/privacy
 
 ## 문의
 
