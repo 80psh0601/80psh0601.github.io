@@ -58,10 +58,13 @@ window.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')try
 var beside={};
 ['pointerdown','pointermove','pointerup','pointercancel'].forEach(function(t){window.addEventListener(t,function(e){
   var v=document.querySelector('flutter-view'),i=e.pointerId;
-  if(!e.isTrusted||e.pointerType==='mouse'||!v||v.contains(e.target))return;
+  if(!e.isTrusted||e.pointerType==='mouse'||!v)return;
   var r=v.getBoundingClientRect();
+  // A fingertip just past the edge is given to the game with a place outside it, which it drops: move that in too.
+  if(t==='pointerdown'&&v.contains(e.target)&&e.clientX>=r.left&&e.clientX<r.right)return;
   if(t==='pointerdown')beside[i]=Math.min(Math.max(e.clientX,r.left+2),r.right-2)-e.clientX;
   if(!(i in beside))return;
+  e.stopPropagation();
   v.dispatchEvent(new PointerEvent(t,{bubbles:true,cancelable:true,pointerId:i,pointerType:e.pointerType,isPrimary:e.isPrimary,button:e.button,buttons:e.buttons,pressure:e.pressure,clientX:e.clientX+beside[i],clientY:e.clientY}));
   if(t==='pointerup'||t==='pointercancel')delete beside[i];
 },true)});
