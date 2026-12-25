@@ -51,6 +51,8 @@ function wake(){loadSounds();if(ac&&ac.state!=='running'&&!document.hidden)ac.re
 ['pointerup','touchend','click','keydown'].forEach(function(e){window.addEventListener(e,wake,{capture:true,passive:true})});
 document.addEventListener('visibilitychange',function(){if(document.hidden){m.pause();if(ac)ac.suspend()}else{if(ac)ac.resume().catch(function(){});tryMusic()}});
 window.addEventListener('contextmenu',function(e){e.preventDefault()});
+// A mouse let go beside the game (the page is wider than it) must still count as let go.
+window.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')try{e.target.setPointerCapture(e.pointerId)}catch(x){}},true);
 var ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(!/Android/.test(ua)&&navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 function copy(s){
   function old(){var t=document.createElement('textarea');t.value=s;t.style.cssText='position:fixed;opacity:0;-webkit-user-select:text;user-select:text';document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok?'copied':'failed'}
