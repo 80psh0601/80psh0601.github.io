@@ -28,11 +28,16 @@ main{max-width:720px;margin:0 auto;padding:14px 12px 40px;display:grid;gap:10px;
 .t{min-width:0;flex:1}
 .t b{display:block;font-size:17px}
 .t span{display:block;color:var(--soft);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.now{display:flex;align-items:center;gap:14px;max-width:696px;margin:16px 12px 0;padding:14px;border-radius:24px;text-decoration:none;color:#fff;background:linear-gradient(#ff8fbd,#ff6fa8);box-shadow:0 6px 0 #d94a86}
+.now{max-width:696px;margin:16px 12px 0;padding:12px 12px 16px;border-radius:24px;text-align:center;color:#fff;background:linear-gradient(#ff8fbd,#ff6fa8);box-shadow:0 6px 0 #d94a86}
 @media (min-width:720px){.now{margin:16px auto 0}}
-.now:active{transform:translateY(4px);box-shadow:0 2px 0 #d94a86}
-.now img{width:76px;height:76px;border-radius:18px;flex:none;transform-origin:50% 100%;animation:b 1.2s infinite}
-.now b{display:block;font-size:22px;line-height:1.2}.now span{font-size:14px}
+.now h2{margin:0;font-size:22px;line-height:1.2}.now p{margin:2px 0 10px;font-size:14px}
+.now div{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media (max-width:480px){.now div{grid-template-columns:repeat(2,1fr)}}
+.now a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px;border-radius:18px;background:#fff;color:#3a2a66;text-decoration:none;box-shadow:0 4px 0 #d94a86}
+.now a:active{transform:translateY(3px);box-shadow:0 1px 0 #d94a86}
+.now img{width:76px;height:76px;border-radius:18px;transform-origin:50% 100%;animation:b 1.6s infinite}
+.now a:nth-child(2) img{animation-delay:.2s}.now a:nth-child(3) img{animation-delay:.4s}.now a:nth-child(4) img{animation-delay:.6s}
+.now b{font-size:15px;line-height:1.2}
 @keyframes b{0%,30%,100%{transform:none}10%{transform:scale(1.08,.88)}20%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:reduce){.now img{animation:none}}
 .bs{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
@@ -70,7 +75,7 @@ footer a{color:inherit}
 <h1>꼼돌 게임</h1>
 <p>혼자 만드는 귀여운 꼼돌이 게임 28가지 · 전부 무료</p>
 </header>
-<a class="now" href="../tower/"><img src="../icons/ggomdolgame.png" alt=""><div><b>▶ 바로 하기</b><span>말랑 타워, 설치 없이 여기서 바로 해 보기</span></div></a>
+<section class="now"><h2>▶ 바로 하기</h2><p>설치도 가입도 없이 여기서 바로 해 보세요.</p><div><a href="../golf/play/"><img src="../icons/golf.png" alt="" width="76" height="76"><b>또르르 골프</b></a><a href="../escape/play/"><img src="../icons/escape.png" alt="" width="76" height="76"><b>철컥철컥 방탈출</b></a><a href="../jelly/play/"><img src="../icons/jelly.png" alt="" width="76" height="76"><b>톡톡 젤리 맞추기</b></a><a href="../tower/"><img src="../icons/ggomdolgame.png" alt="" width="76" height="76"><b>말랑 타워</b></a></div></section>
 <main>
 <div class="c" data-gp="https://play.google.com/store/apps/details?id=ggomdol.game.ggomdolgame" data-as="https://apps.apple.com/app/id6839071299" data-v="../videos/01.mp4 ../videos/04.mp4 ../videos/07.mp4"><img src="../icons/ggomdolgame.png" alt="" width="96" height="96" loading="lazy"><div class="t"><b>말랑 타워</b><span lang="en">Squishy Tower</span><div class="bs"><button class="b v" type="button" aria-label="Watch Squishy Tower" title="Video"><svg aria-hidden="true"><use href="#v"/></svg></button><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.ggomdolgame" aria-label="Squishy Tower on Google Play" title="Google Play"><svg aria-hidden="true"><use href="#gp"/></svg></a><a class="b as" href="https://apps.apple.com/app/id6839071299" aria-label="Squishy Tower on the App Store" title="App Store"><svg aria-hidden="true"><use href="#as"/></svg></a></div></div></div>
 <div class="c" data-gp="https://play.google.com/store/apps/details?id=ggomdol.game.parade" data-as="https://apps.apple.com/app/id6840903494" data-v="../videos/02.mp4 ../videos/05.mp4 ../videos/08.mp4"><img src="../icons/parade.png" alt="" width="96" height="96" loading="lazy"><div class="t"><b>우르르 대행진</b><span lang="en">Big Parade</span><div class="bs"><button class="b v" type="button" aria-label="Watch Big Parade" title="Video"><svg aria-hidden="true"><use href="#v"/></svg></button><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.parade" aria-label="Big Parade on Google Play" title="Google Play"><svg aria-hidden="true"><use href="#gp"/></svg></a><a class="b as" href="https://apps.apple.com/app/id6840903494" aria-label="Big Parade on the App Store" title="App Store"><svg aria-hidden="true"><use href="#as"/></svg></a></div></div></div>
