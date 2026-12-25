@@ -69,8 +69,8 @@ var beside={};
   if(t==='pointerup'||t==='pointercancel')delete beside[i];
 },true)});
 var ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(!/Android/.test(ua)&&navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-var apple=0;
-try{fetch('https://80psh0601.github.io/play/apps.json').then(function(r){return r.json()}).then(function(j){apple=j['fishing']||0}).catch(function(){})}catch(e){}
+var apple=0,known=null;
+try{known=fetch('https://80psh0601.github.io/play/apps.json').then(function(r){return r.json()}).then(function(j){apple=j['fishing']||0}).catch(function(){})}catch(e){}
 function copy(s){
   function old(){var t=document.createElement('textarea');t.value=s;t.style.cssText='position:fixed;opacity:0;-webkit-user-select:text;user-select:text';document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}t.remove();return ok?'copied':'failed'}
   return navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(s).then(function(){return 'copied'},old):Promise.resolve(old());
@@ -88,6 +88,8 @@ window.gg={
   },
   games:function(ko){var u='https://80psh0601.github.io/play/'+(ko?'ko/':'');if(window.top!==window)window.open(u,'_blank');else location.href=u},
   // Not in the App Store yet: known from the download page's daily check.
+  // The game asks once as it draws the home screen, so an iPhone waits a moment for the answer.
+  ready:function(){return ios&&known?Promise.race([known,new Promise(function(r){setTimeout(r,1500)})]):null},
   soon:function(){return ios&&!apple},
   store:function(){
     // Inside another site's frame (itch.io) the stores refuse to open: new tab.
@@ -148,7 +150,7 @@ _flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238
 
 _flutter.loader.load({
   onEntrypointLoaded:async function(i){
-    try{var app=await i.initializeEngine({hostElement:document.getElementById('game')});await app.runApp()}catch(e){console.error(e);ggFail()}
+    try{var app=await i.initializeEngine({hostElement:document.getElementById('game')});await gg.ready();await app.runApp()}catch(e){console.error(e);ggFail()}
   }
 }).catch(function(e){console.error(e);ggFail()});
 </script>
