@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://80psh0601.github.io/sitemap.xml
