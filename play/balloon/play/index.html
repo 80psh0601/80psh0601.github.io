@@ -51,6 +51,20 @@ function wake(){loadSounds();if(ac&&ac.state!=='running'&&!document.hidden)ac.re
 ['pointerup','touchend','click','keydown'].forEach(function(e){window.addEventListener(e,wake,{capture:true,passive:true})});
 document.addEventListener('visibilitychange',function(){if(document.hidden){m.pause();if(ac)ac.suspend()}else{if(ac)ac.resume().catch(function(){});tryMusic()}});
 window.addEventListener('contextmenu',function(e){e.preventDefault()});
+// A mouse let go beside the game (the page is wider than it) must still count as let go.
+window.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')try{e.target.setPointerCapture(e.pointerId)}catch(x){}},true);
+// The whole screen is the button: on a phone held sideways or a tablet the game
+// is a column in the middle, and a finger beside it counts at its nearest edge.
+var beside={};
+['pointerdown','pointermove','pointerup','pointercancel'].forEach(function(t){window.addEventListener(t,function(e){
+  var v=document.querySelector('flutter-view'),i=e.pointerId;
+  if(!e.isTrusted||e.pointerType==='mouse'||!v||v.contains(e.target))return;
+  var r=v.getBoundingClientRect();
+  if(t==='pointerdown')beside[i]=Math.min(Math.max(e.clientX,r.left+2),r.right-2)-e.clientX;
+  if(!(i in beside))return;
+  v.dispatchEvent(new PointerEvent(t,{bubbles:true,cancelable:true,pointerId:i,pointerType:e.pointerType,isPrimary:e.isPrimary,button:e.button,buttons:e.buttons,pressure:e.pressure,clientX:e.clientX+beside[i],clientY:e.clientY}));
+  if(t==='pointerup'||t==='pointercancel')delete beside[i];
+},true)});
 var ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(!/Android/.test(ua)&&navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 var apple=0;
 try{fetch('https://80psh0601.github.io/play/apps.json').then(function(r){return r.json()}).then(function(j){apple=j['balloon']||0}).catch(function(){})}catch(e){}
