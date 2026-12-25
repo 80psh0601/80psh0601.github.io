@@ -3,6 +3,10 @@
 <head>
 <base href="/play/balloon/play/">
 <meta charset="utf-8">
+<script>
+// The arcade in another game passes the language the player chose there.
+(function(){var q=/[?&]lang=([a-z]{2})(&|$)/.exec(location.search);if(q)try{Object.defineProperty(navigator,'language',{get:function(){return q[1]}});Object.defineProperty(navigator,'languages',{get:function(){return [q[1]]}})}catch(e){}})();
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Ggomdol Floaty Balloon — play free in your browser</title>
 <meta name="description" content="Hold to puff up and float, let go to shrink! Dodge thorns in 6 lands, 120 levels. Try the start free in your browser: no ads, no sign-up.">

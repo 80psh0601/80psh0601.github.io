@@ -3,6 +3,10 @@
 <head>
 <base href="/play/tower/">
 <meta charset="utf-8">
+<script>
+// The arcade in another game passes the language the player chose there.
+(function(){var q=/[?&]lang=([a-z]{2})(&|$)/.exec(location.search);if(q)try{Object.defineProperty(navigator,'language',{get:function(){return q[1]}});Object.defineProperty(navigator,'languages',{get:function(){return [q[1]]}})}catch(e){}})();
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Squishy Tower — play free in your browser | Ggomdol</title>
 <meta name="description" content="Hold, squish, let go, boing! Climb the candy tower before the strawberry syrup gets you. Free, no ads, no sign-up.">
