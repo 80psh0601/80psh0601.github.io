@@ -80,7 +80,7 @@ class CompiledApp {
       AF: s => s.toUpperCase(),
       AG: (wasmFunction,f) => finalizeWrapper(f, function(x0) { return wasmFunction(f,arguments.length,x0) }),
       AH: x0 => x0.unlock(),
-      AI: x0 => x0.offsetHeight,
+      AI: x0 => x0.stopPropagation(),
       AJ: (x0,x1) => x0.getItem(x1),
       B: s => printToConsole(s),
       BB: x0 => new Uint16Array(x0),
@@ -90,7 +90,7 @@ class CompiledApp {
       BF: (x0,x1) => x0[x1],
       BG: x0 => x0.now(),
       BH: (x0,x1) => x0.lock(x1),
-      BI: x0 => x0.offsetWidth,
+      BI: x0 => x0.disabled,
       BJ: x0 => x0.localStorage,
       C: Function.prototype.call.bind(Number.prototype.toString),
       CB: x0 => new Int32Array(x0),
@@ -101,7 +101,7 @@ class CompiledApp {
       CF: x0 => x0.length,
       CG: x0 => x0.performance,
       CH: x0 => x0.orientation,
-      CI: x0 => x0.stopPropagation(),
+      CI: (x0,x1) => { x0.min = x1 },
       CJ: (x0,x1) => x0.key(x1),
       D: Function.prototype.call.bind(BigInt.prototype.toString),
       DB: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
@@ -116,7 +116,7 @@ class CompiledApp {
       DF: (x0,x1) => x0.exec(x1),
       DG: (d, digits) => d.toFixed(digits),
       DH: (x0,x1) => x0.querySelector(x1),
-      DI: x0 => x0.disabled,
+      DI: (x0,x1) => { x0.max = x1 },
       DJ: x0 => x0.length,
       E: (exn) => {
         let stackString = exn.toString();
@@ -134,7 +134,7 @@ class CompiledApp {
       EF: x0 => x0.unicode,
       EG: x0 => x0.maxHeight,
       EH: (x0,x1) => { x0.title = x1 },
-      EI: (x0,x1) => { x0.min = x1 },
+      EI: (x0,x1) => { x0.disabled = x1 },
       EJ: (x0,x1) => x0.removeItem(x1),
       F: () => new Error().stack,
       FB: x0 => new Float32Array(x0),
@@ -144,7 +144,7 @@ class CompiledApp {
       FF: x0 => x0.index,
       FG: x0 => x0.maxWidth,
       FH: (x0,x1) => x0.vibrate(x1),
-      FI: (x0,x1) => { x0.max = x1 },
+      FI: (x0,x1) => { x0.scrollLeft = x1 },
       FJ: (x0,x1,x2) => x0.setItem(x1,x2),
       G: s => JSON.stringify(s),
       GB: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
@@ -159,7 +159,7 @@ class CompiledApp {
       GF: (x0,x1) => { x0.lastIndex = x1 },
       GG: x0 => x0.minHeight,
       GH: x0 => x0.arrayBuffer(),
-      GI: (x0,x1) => { x0.disabled = x1 },
+      GI: (x0,x1) => { x0.spellcheck = x1 },
       GJ: x0 => x0.length,
       H: Function.prototype.call.bind(Number.prototype.toString),
       HB: x0 => new Float64Array(x0),
@@ -177,7 +177,7 @@ class CompiledApp {
         }
         return 3;
       },
-      HI: (x0,x1) => { x0.scrollLeft = x1 },
+      HI: (x0,x1) => { x0.disabled = x1 },
       HJ: x0 => x0.getReader(),
       I: Function.prototype.call.bind(String.prototype.indexOf),
       IB: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
@@ -192,7 +192,7 @@ class CompiledApp {
       IF: x0 => x0.ignoreCase,
       IG: (x0,x1) => x0.removeProperty(x1),
       IH: x0 => x0.status,
-      II: (x0,x1) => { x0.spellcheck = x1 },
+      II: (a, i) => a.splice(i, 1),
       IJ: x0 => x0.value,
       J: (s, p, i) => s.lastIndexOf(p, i),
       JB: x0 => new ArrayBuffer(x0),
@@ -202,7 +202,7 @@ class CompiledApp {
       JF: x0 => x0.multiline,
       JG: (x0,x1) => x0.add(x1),
       JH: (x0,x1) => x0.fetch(x1),
-      JI: (x0,x1) => { x0.disabled = x1 },
+      JI: a => a.pop(),
       JJ: x0 => x0.done,
       K: (exn) => {
         if (exn instanceof Error) {
@@ -245,7 +245,7 @@ class CompiledApp {
       KF: x0 => x0.flags,
       KG: x0 => x0.data,
       KH: x0 => x0.content,
-      KI: (a, i) => a.splice(i, 1),
+      KI: (map, o, v) => map.set(o, v),
       KJ: x0 => x0.read(),
       L: o => o === undefined,
       LB: (x0,x1,x2) => new DataView(x0,x1,x2),
@@ -261,7 +261,7 @@ class CompiledApp {
       },
       LG: (x0,x1) => { x0.scrollTop = x1 },
       LH: x0 => x0.document,
-      LI: a => a.pop(),
+      LI: (map, o) => map.get(o),
       LJ: x0 => x0.body,
       M: o => String(o),
       MB: (o, p) => o[p],
@@ -271,7 +271,7 @@ class CompiledApp {
       MF: o => o instanceof RegExp,
       MG: (x0,x1,x2) => x0.setSelectionRange(x1,x2),
       MH: () => typeof dartUseDateNowForTicks !== "undefined",
-      MI: (map, o, v) => map.set(o, v),
+      MI: () => new WeakMap(),
       MJ: (x0,x1) => new OffscreenCanvas(x0,x1),
       N: (c) =>
       queueMicrotask(() => dartInstance.exports.$invokeCallback(c)),
@@ -650,7 +650,7 @@ class CompiledApp {
           setValue(wasmArray, wasmArrayOffset + i, jsArray[jsArrayOffset + i]);
         }
       },
-      tH: (map, o) => map.get(o),
+      tH: x0 => new WeakRef(x0),
       tI: x0 => x0.code,
       u: () => [],
       uB: (o, start, length) => new Float32Array(o.buffer, o.byteOffset + start, length),
@@ -659,7 +659,7 @@ class CompiledApp {
       uE: x0 => x0.tiltX,
       uF: x0 => x0.hash,
       uG: (x0,x1) => x0.dispatchEvent(x1),
-      uH: () => new WeakMap(),
+      uH: x0 => x0.deref(),
       uI: x0 => x0.repeat,
       v: (a, i) => a.push(i),
       vB: (o, start, length) => new Uint32Array(o.buffer, o.byteOffset + start, length),
@@ -668,7 +668,7 @@ class CompiledApp {
       vE: x0 => x0.pointerType,
       vF: x0 => x0.state,
       vG: (x0,x1) => x0.createEvent(x1),
-      vH: x0 => new WeakRef(x0),
+      vH: () => globalThis.WeakRef,
       vI: (wasmFunction,f) => finalizeWrapper(f, function(x0) { return wasmFunction(f,arguments.length,x0) }),
       w: x0 => new Int8Array(x0),
       wB: (o, start, length) => new Int32Array(o.buffer, o.byteOffset + start, length),
@@ -677,7 +677,7 @@ class CompiledApp {
       wE: x0 => x0.pointerId,
       wF: (x0,x1) => x0.go(x1),
       wG: (x0,x1,x2,x3) => x0.initEvent(x1,x2,x3),
-      wH: x0 => x0.deref(),
+      wH: (x0,x1,x2) => x0.insertBefore(x1,x2),
       wI: x0 => x0.userAgent,
       x: (jsArray, jsArrayOffset, wasmArray, wasmArrayOffset, length) => {
         const getValue = dartInstance.exports.$wasmI8ArrayGet;
@@ -691,7 +691,7 @@ class CompiledApp {
       xE: x0 => x0.getCoalescedEvents(),
       xF: x0 => x0.parentElement,
       xG: x0 => x0.readText(),
-      xH: () => globalThis.WeakRef,
+      xH: x0 => x0.id,
       xI: x0 => x0.navigator,
       y: x0 => new Uint8Array(x0),
       yB: (o, start, length) => new Int16Array(o.buffer, o.byteOffset + start, length),
@@ -700,7 +700,7 @@ class CompiledApp {
       yE: (x0,x1) => x0.getModifierState(x1),
       yF: (x0,x1) => x0.querySelectorAll(x1),
       yG: x0 => x0.clipboard,
-      yH: (x0,x1,x2) => x0.insertBefore(x1,x2),
+      yH: x0 => x0.offsetHeight,
       yI: (x0,x1,x2,x3) => x0.open(x1,x2,x3),
       z: x0 => new Uint8ClampedArray(x0),
       zB: (o, start, length) => new Uint8ClampedArray(o.buffer, o.byteOffset + start, length),
@@ -709,7 +709,7 @@ class CompiledApp {
       zE: s => s.trimLeft(),
       zF: (x0,x1) => x0.requestAnimationFrame(x1),
       zG: (x0,x1) => x0.writeText(x1),
-      zH: x0 => x0.id,
+      zH: x0 => x0.offsetWidth,
       zI: () => globalThis.window,
 
     };
