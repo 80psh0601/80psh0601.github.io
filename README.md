@@ -86,6 +86,8 @@
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_echo/privacy>
 - **어부바 대모험 꼼돌** — 친구를 업고 떠나는 포근한 모험
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_piggyback/privacy>
+- **백 년 마을 꼼돌** — 둘이서 시작해, 고르는 대로 달라지는 백 년의 이야기
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_village/privacy>
 
 ## 문의
 
