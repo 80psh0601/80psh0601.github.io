@@ -59,7 +59,11 @@ dialog::backdrop{background:rgba(20,12,40,.86)}
 footer{text-align:center;color:var(--soft);font-size:13px;padding:0 16px 32px}
 footer a{color:inherit}
 .all{max-width:720px;margin:0 auto;padding:0 16px 20px;text-align:center;color:var(--soft);font-size:13px;line-height:2}.all a{color:inherit}
+/* ?app=1: the page inside our own games. Only games this phone's store has; no web games, clips or outside links. */
+.app .now,.app footer,.app header p,.app header img,.app .b.v,.app [data-page],.app.ios .gp,.app.ios .c[data-as=""],.app.and .as,.app.and .c[data-gp=""]{display:none}
+.app header{padding-top:14px}
 </style>
+<script>if(new URLSearchParams(location.search).get('app'))document.documentElement.className='app '+(/Android/.test(navigator.userAgent)?'and':'ios')</script>
 <link rel="canonical" href="https://80psh0601.github.io/play/">
 <link rel="alternate" hreflang="en" href="https://80psh0601.github.io/play/">
 <link rel="alternate" hreflang="ko" href="https://80psh0601.github.io/play/ko/">
