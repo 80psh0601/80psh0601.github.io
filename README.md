@@ -88,6 +88,8 @@
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_piggyback/privacy>
 - **백 년 마을 꼼돌** — 둘이서 시작해, 고르는 대로 달라지는 백 년의 이야기
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_village/privacy>
+- **구름고래 마을 꼼돌** — 우르르 달리면 고래가 기우뚱! 구름고래 등에 마을을 짓는 하늘 여행
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_whale/privacy>
 
 ## 문의
 
