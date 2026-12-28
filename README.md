@@ -90,6 +90,8 @@
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_village/privacy>
 - **구름고래 마을 꼼돌** — 우르르 달리면 고래가 기우뚱! 구름고래 등에 마을을 짓는 하늘 여행
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_whale/privacy>
+- **워터 러시 꼼돌** — 밀려오는 불 떼를 물로 꺼라! 소방대원 꼼돌들의 물 소방 액션
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_water/privacy>
 
 ## 문의
 
