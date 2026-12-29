@@ -68,17 +68,17 @@
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_garden/privacy>
 - **[쓱싹쓱싹 땅따먹기 꼼돌](https://80psh0601.github.io/play/ko/land/)** — 선을 긋고 돌아오면 내 땅! 숨은 그림을 찾는 땅따먹기 액션
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_land/privacy>
-- **와장창 과자 성 부수기 꼼돌** — 흔들고 부수고 친구 구하기
+- **[와장창 과자 성 부수기 꼼돌](https://80psh0601.github.io/play/ko/castle/)** — 흔들고 부수고 친구 구하기
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_castle/privacy>
-- **돌돌 뭉치기 공굴리기 꼼돌** — 굴리고 붙이면 뿅 변신!
+- **[돌돌 뭉치기 공굴리기 꼼돌](https://80psh0601.github.io/play/ko/roll/)** — 굴리고 붙이면 뿅 변신!
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_roll/privacy>
-- **부릉부릉 배달 드리프트 꼼돌** — 확 꺾고 부웅, 식기 전에 배달!
+- **[부릉부릉 배달 드리프트 꼼돌](https://80psh0601.github.io/play/ko/scooter/)** — 확 꺾고 부웅, 식기 전에 배달!
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_scooter/privacy>
-- **꼬깃꼬깃 종이 지도 퍼즐 꼼돌** — 접어서 길을 잇는 어려운 퍼즐
+- **[꼬깃꼬깃 종이 지도 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/paper/)** — 접어서 길을 잇는 어려운 퍼즐
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_paper/privacy>
-- **뒤죽박죽 규칙 나라 퍼즐 꼼돌** — 조각을 밀어 규칙을 바꿔요!
+- **[뒤죽박죽 규칙 나라 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/rules/)** — 조각을 밀어 규칙을 바꿔요!
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_rules/privacy>
-- **찰칵찰칵 사진 탐험 꼼돌** — 숨은 꼼돌들의 귀여운 순간을 찰칵!
+- **[찰칵찰칵 사진 탐험 꼼돌](https://80psh0601.github.io/play/ko/photo/)** — 숨은 꼼돌들의 귀여운 순간을 찰칵!
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_photo/privacy>
 - **휙휙 갈고리 스윙 탐험 꼼돌** — 걸고, 놓고, 휙! 한 손가락 액션
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_swing/privacy>
