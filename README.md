@@ -51,47 +51,47 @@
 - **[또르르 미니 골프 꼼돌](https://80psh0601.github.io/play/ko/golf/)** — 당겼다 놓아 쏙 넣는 한 손가락 미니 골프
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_golf/privacy>
 - **[덜컹덜컹 인형뽑기 꼼돌](https://80psh0601.github.io/play/ko/claw/)** — 운 말고 실력으로 뽑는 손맛
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4379b57cf0b480e68833e59fefba4b24>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_claw/privacy>
 - **[퐁당 낚시터 꼼돌](https://80psh0601.github.io/play/ko/fishing/)** — 한 손가락으로 겨루는 짜릿한 낚시
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4369b57cf0b4803ca85ccb2f12438f21>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_fishing/privacy>
 - **[술술 털실 풀기 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/yarn/)** — 톡 누르면 술술 풀리는 털실 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4359b57cf0b480828ef1d6e34432128f>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_yarn/privacy>
 - **[뚝딱 수리점 꼼돌](https://80psh0601.github.io/play/ko/repair/)** — 뜯고 갈고 조립하는 수리 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4359b57cf0b4803ebd0fc8a1a446b61c>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_repair/privacy>
 - **[통통 구슬 벽돌깨기 꼼돌](https://80psh0601.github.io/play/ko/marble/)** — 변신 구슬로 블록을 펑! 와르르
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4359b57cf0b4800db15ad14eaba68325>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_marble/privacy>
 - **[쏙쏙 화석 발굴 탐험대 꼼돌](https://80psh0601.github.io/play/ko/fossil/)** — 땅속 깊이 파서 옛날 화석을 찾아요
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4329b57cf0b48092a98cf5df0becf954>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_fossil/privacy>
 - **[별님 배웅 타워디펜스 꼼돌](https://80psh0601.github.io/play/ko/star/)** — 친구들과 아기 별님에게 빛을 채워요
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4319b57cf0b480968548f855adbaf89b>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_star/privacy>
 - **[몽글몽글 비눗방울 대작전 꼼돌](https://80psh0601.github.io/play/ko/bubble/)** — 비눗방울로 꾸러기를 꽃으로 퐁!
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4319b57cf0b48090b290c7636d96f74d>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_bubble/privacy>
 - **[골목 문방구 키우기 꼼돌](https://80psh0601.github.io/play/ko/shop/)** — 할머니 문방구를 키우는 가게 경영
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4309b57cf0b480ea9829d2b700a31dac>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_shop/privacy>
 - **[둥실 풍선 꼼돌](https://80psh0601.github.io/play/ko/balloon/)** — 꾹 누르면 둥실, 떼면 작아져 쏙
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/42e9b57cf0b4805bb6c7dcc796654fbc>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_balloon/privacy>
 - **[데굴데굴 선물 포장 꼼돌](https://80psh0601.github.io/play/ko/gift/)** — 상자를 굴려 여섯 면을 포장하는 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/42c9b57cf0b48089a5bcc86c8978ab42>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_gift/privacy>
 - **[칙칙폭폭 기찻길 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/train/)** — 길어졌다 짧아졌다, 기차 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/42c9b57cf0b480549898ce14cc7d6e19>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_train/privacy>
 - **[쌍둥이 미로 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/twins/)** — 둘이 함께 움직이는 거울 미로 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/42c9b57cf0b480ad84b5c3b8af497d1f>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_twins/privacy>
 - **[물감 공방 색 섞기 꼼돌](https://80psh0601.github.io/play/ko/paint/)** — 물감을 섞어 색을 만드는 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/42b9b57cf0b48030acdfca9aae17ead9>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_paint/privacy>
 - **[콩콩 보물섬 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/treasure/)** — 숫자로 찾는 보물섬 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/42b9b57cf0b4800cbdaef1f5bd47f362>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_treasure/privacy>
 - **[우르르 대행진 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/parade/)** — 할 일을 톡! 파고 놓고 펑! 꼼돌 길 안내
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4289b57cf0b4804e8af6fb47458b53f3>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_parade/privacy>
 - **[미끌 얼음길 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/slide/)** — 밀면 쭉! 얼음길 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4279b57cf0b480bf9fabd8109f4c30a9>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_slide/privacy>
 - **[콕콕 틀린그림찾기 꼼돌](https://80psh0601.github.io/play/ko/spot/)** — 두 그림, 다른 곳을 찾아 톡!
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4279b57cf0b480f4961cd94f78253ea5>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_spot/privacy>
 - **[영차 운동회 꼼돌](https://80psh0601.github.io/play/ko/sportsday/)** — 청팀 백팀, 톡! 한 손가락 운동회
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4259b57cf0b480a89b13c2802fe5d2dc>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_sportsday/privacy>
 - **[냠냠 도시락 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/lunchbox/)** — 반찬 끌어 넣고 딸깍! 칸 채우기 퍼즐
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4259b57cf0b48003b388d49b631700aa>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_lunchbox/privacy>
 - **[말랑 타워 꼼돌](https://80psh0601.github.io/play/ko/squishy-tower/)** — 꾹 눌렀다 떼면 퐁! 딸기 시럽 피해 탑 오르기
-  - 개인정보 처리방침: <https://superficial-booklet-501.notion.site/4239b57cf0b4802fbaf0d688995fb8af>
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdolgame/privacy>
 
 ## 문의
 
