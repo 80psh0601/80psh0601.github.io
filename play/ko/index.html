@@ -56,6 +56,12 @@ dialog::backdrop{background:rgba(20,12,40,.86)}
 footer{text-align:center;color:var(--soft);font-size:13px;padding:0 16px 32px}
 footer a{color:inherit}
 .all{max-width:720px;margin:0 auto;padding:0 16px 20px;text-align:center;color:var(--soft);font-size:13px;line-height:2}.all a{color:inherit}
+.yt{position:relative;display:block;color:#fff;border-radius:18px;overflow:hidden;background:#1b1330;text-decoration:none}
+.yt img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.yt i{position:absolute;left:50%;top:44%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#d43a78;font:26px/64px sans-serif;text-align:center;text-indent:4px}
+.yt b,.yt small{display:block;padding:0 14px;color:#fff;font-size:16px;line-height:1.35}.yt b{padding-top:10px}.yt small{padding-bottom:11px;opacity:.75;font-size:13px}.yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+#stories{max-width:720px;margin:0 auto;padding:0 12px 32px}#stories h2{margin:0 4px 10px;font-size:20px}#stories>div{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.f a{border:2px solid var(--line);border-radius:999px;padding:9px 18px;background:var(--card);font-weight:700;font-size:15px;line-height:1.2;color:inherit;text-decoration:none}
+.app #stories,.only+#stories{display:none}
 /* ?app=1: the page inside our own games. Only games this phone's store has; no web games, clips or outside links. */
 .app .f,.app .fh,.app .b.pl,.app footer,.app header p,.app header img,.app .b.v,.app [data-page],.app.ios .gp,.app.ios .c[data-as=""],.app.and .as,.app.and .c[data-gp=""]{display:none}
 .app header{padding-top:14px}
@@ -78,7 +84,7 @@ footer a{color:inherit}
 <h1>꼼돌 게임즈</h1>
 <p>혼자 만드는 귀여운 꼼돌이 게임 41가지 · 전부 무료</p>
 </header>
-<div class="f" role="group" aria-label="Show"><button type="button" aria-pressed="true">전체 41</button><button type="button" aria-pressed="false"><svg class="gi" aria-hidden="true"><use href="#pl"/></svg> 바로 하기 10</button></div>
+<div class="f" role="group" aria-label="Show"><button type="button" aria-pressed="true">전체 41</button><button type="button" aria-pressed="false"><svg class="gi" aria-hidden="true"><use href="#pl"/></svg> 바로 하기 10</button><a href="#stories">▶ 이야기 영상 2</a></div>
 <p class="fh"><span class="gr"><svg class="gi" aria-hidden="true"><use href="#pl"/></svg></span> 를 누르면 설치 없이 여기서 바로 해요.</p>
 <main>
 <div class="c" data-gp="" data-as="" data-v="" data-page="village/"><img src="../icons/village.png" alt="" width="96" height="96"><div class="t"><b>백 년 마을</b><span lang="en">100-Year Village</span><div class="bs"><a class="b soon" href="village/">곧 나와요</a></div></div></div>
@@ -124,6 +130,10 @@ footer a{color:inherit}
 <div class="c" data-gp="https://play.google.com/store/apps/details?id=ggomdol.game.lunchbox" data-as="https://apps.apple.com/app/id6839937871" data-v="../videos/11.mp4"><img src="../icons/lunchbox.png" alt="" width="96" height="96" loading="lazy"><div class="t"><b>냠냠 도시락 퍼즐</b><span lang="en">Yummy Lunch Puzzle</span><div class="bs"><button class="b v" type="button" aria-label="Watch Yummy Lunch Puzzle" title="Video"><svg aria-hidden="true"><use href="#v"/></svg></button><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.lunchbox" aria-label="Yummy Lunch Puzzle on Google Play" title="Google Play"><svg aria-hidden="true"><use href="#gp"/></svg></a><a class="b as" href="https://apps.apple.com/app/id6839937871" aria-label="Yummy Lunch Puzzle on the App Store" title="App Store"><svg aria-hidden="true"><use href="#as"/></svg></a></div></div></div>
 <div class="c w" data-gp="https://play.google.com/store/apps/details?id=ggomdol.game.ggomdolgame" data-as="https://apps.apple.com/app/id6839071299" data-v="../videos/01.mp4 ../videos/04.mp4 ../videos/07.mp4"><img src="../icons/ggomdolgame.png" alt="" width="96" height="96" loading="lazy"><div class="t"><b>말랑 타워</b><span lang="en">Squishy Tower</span><div class="bs"><a class="b pl" href="../tower/" aria-label="Play Squishy Tower in the browser" title="Play"><svg aria-hidden="true"><use href="#pl"/></svg></a><button class="b v" type="button" aria-label="Watch Squishy Tower" title="Video"><svg aria-hidden="true"><use href="#v"/></svg></button><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.ggomdolgame" aria-label="Squishy Tower on Google Play" title="Google Play"><svg aria-hidden="true"><use href="#gp"/></svg></a><a class="b as" href="https://apps.apple.com/app/id6839071299" aria-label="Squishy Tower on the App Store" title="App Store"><svg aria-hidden="true"><use href="#as"/></svg></a></div></div></div>
 </main>
+<section id="stories"><h2>꼼돌 이야기 영상</h2><div><a class="yt" href="https://www.youtube.com/watch?v=iPNUlnt93tM" data-y="iPNUlnt93tM"><img src="../icons/film-iPNUlnt93tM.jpg" alt="" width="640" height="360" loading="lazy"><i aria-hidden="true">▶</i><b>마지막 줄이 비어 있는 노래</b><small>9분</small></a><a class="yt" href="https://www.youtube.com/watch?v=2yrTDSI-tdk" data-y="2yrTDSI-tdk"><img src="../icons/film-2yrTDSI-tdk.jpg" alt="" width="640" height="360" loading="lazy"><i aria-hidden="true">▶</i><b>별등이 꺼진 날</b><small>6분</small></a></div></section>
+<script>document.querySelectorAll('.yt').forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||a.querySelector('iframe'))return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.y+'?autoplay=1&playsinline=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=a.querySelector('b').textContent;
+f.referrerPolicy='strict-origin-when-cross-origin';a.querySelector('img').replaceWith(f);a.querySelector('i').remove()})})</script>
 <dialog id="d" aria-labelledby="dn"><div class="p">
 <b id="dn"></b><button class="x" type="button" aria-label="Close">✕</button>
 <video playsinline controls preload="none"></video>
