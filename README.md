@@ -80,17 +80,17 @@
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_rules/privacy>
 - **[찰칵찰칵 사진 탐험 꼼돌](https://80psh0601.github.io/play/ko/photo/)** — 숨은 꼼돌들의 귀여운 순간을 찰칵!
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_photo/privacy>
-- **휙휙 갈고리 스윙 탐험 꼼돌** — 걸고, 놓고, 휙! 한 손가락 액션
+- **[휙휙 갈고리 스윙 탐험 꼼돌](https://80psh0601.github.io/play/ko/swing/)** — 걸고, 놓고, 휙! 한 손가락 액션
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_swing/privacy>
-- **어제의 나 시간 퍼즐 꼼돌** — 시간을 되감아 나와 힘을 합치는 퍼즐
+- **[어제의 나 시간 퍼즐 꼼돌](https://80psh0601.github.io/play/ko/echo/)** — 시간을 되감아 나와 힘을 합치는 퍼즐
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_echo/privacy>
-- **어부바 대모험 꼼돌** — 친구를 업고 떠나는 포근한 모험
+- **[어부바 대모험 꼼돌](https://80psh0601.github.io/play/ko/piggyback/)** — 친구를 업고 떠나는 포근한 모험
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_piggyback/privacy>
 - **백 년 마을 꼼돌** — 둘이서 시작해, 고르는 대로 달라지는 백 년의 이야기
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_village/privacy>
-- **구름고래 마을 꼼돌** — 우르르 달리면 고래가 기우뚱! 구름고래 등에 마을을 짓는 하늘 여행
+- **[구름고래 마을 꼼돌](https://80psh0601.github.io/play/ko/whale/)** — 우르르 달리면 고래가 기우뚱! 구름고래 등에 마을을 짓는 하늘 여행
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_whale/privacy>
-- **워터 러시 꼼돌** — 밀려오는 불 떼를 물로 꺼라! 소방대원 꼼돌들의 물 소방 액션
+- **[워터 러시 꼼돌](https://80psh0601.github.io/play/ko/water/)** — 밀려오는 불 떼를 물로 꺼라! 소방대원 꼼돌들의 물 소방 액션
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_water/privacy>
 
 ## 문의
