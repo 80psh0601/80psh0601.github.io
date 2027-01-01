@@ -93,6 +93,15 @@
 - **[말랑 타워 꼼돌](https://80psh0601.github.io/play/ko/squishy-tower/)** — 꾹 눌렀다 떼면 퐁! 딸기 시럽 피해 탑 오르기
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdolgame/privacy>
 
+## 앱
+
+- **토닥토닥 하루 습관 꼼돌** · 곧 나와요 — 나를 챙기면 꼼돌도 따라 하는 느긋한 습관 친구
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_day/privacy>
+- **쾅쾅 인증 도장 카메라 꼼돌** · 곧 나와요 — 찍으면 날짜와 며칠째인지 도장이 쾅!
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_stamp/privacy>
+- **쿨쿨 공부 도장판 꼼돌** · 곧 나와요 — 끝낸 단원에 도장 쾅! 시험 범위 진도표
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_study/privacy>
+
 ## 문의
 
 <80psh0601@gmail.com>
