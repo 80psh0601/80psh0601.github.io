@@ -80,4 +80,4 @@ video{display:block;width:min(100%,300px);aspect-ratio:9/16;border-radius:18px;b
 <p class="so"><a href="https://www.youtube.com/@ggomdol_games">YouTube</a> · <a href="https://www.instagram.com/ggondori80/">Instagram</a> · <a href="https://www.tiktok.com/@ggomdol">TikTok</a></p>
 </div><script>document.querySelectorAll('.yt').forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||a.querySelector('iframe'))return;e.preventDefault();
 var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.y+'?autoplay=1&playsinline=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=a.querySelector('b').textContent;
-f.referrerPolicy='strict-origin-when-cross-origin';a.querySelector('img').replaceWith(f);a.querySelector('i').remove()})})</script></body></html>
+f.referrerPolicy='strict-origin-when-cross-origin';a.classList.add('on');a.querySelector('img').replaceWith(f);a.querySelector('i').remove()})})</script></body></html>

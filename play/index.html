@@ -18,20 +18,22 @@
 @media (prefers-color-scheme:dark){:root{--ink:#f4efff;--soft:#b9b0d6;--bg:#241c3d;--card:#32284f;--line:#463a6b;--chip:#463a6b}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-header{text-align:center;padding:28px 16px 8px}
-header img{width:88px;height:88px;border-radius:22px;box-shadow:0 6px 0 rgba(58,42,102,.15)}
-h1{margin:12px 0 4px;font-size:28px;letter-spacing:-.5px}
-header p{margin:0;color:var(--soft)}
-main{max-width:720px;margin:0 auto;padding:14px 12px 40px;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+header{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:12px 14px 8px}
+header img{width:46px;height:46px;border-radius:12px;flex:none}
+header div{min-width:0;flex:1}
+header>a{flex:none;color:var(--soft);font-size:14px}
+h1{margin:0;font-size:20px;line-height:1.25;letter-spacing:-.3px}
+header p{margin:0;color:var(--soft);font-size:13px}
+main{max-width:1080px;margin:0 auto;padding:14px 12px 40px;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
 .c{display:flex;gap:12px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:10px;cursor:pointer}
 .c img{width:76px;height:76px;border-radius:18px;flex:none}
 .t{min-width:0;flex:1}
 .t b{display:block;font-size:17px}
 .t span{display:block;color:var(--soft);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.f{display:flex;justify-content:center;gap:8px;margin:14px 12px 0}
+.f{display:flex;gap:8px;max-width:1080px;margin:12px auto 0;padding:0 14px}
 .f button{border:2px solid var(--line);border-radius:999px;padding:9px 18px;background:var(--card);color:var(--ink);font:700 15px/1.2 inherit;font-family:inherit;cursor:pointer}
 .f button[aria-pressed=true]{background:#d43a78;border-color:#d43a78;color:#fff}
-.fh{margin:8px 16px 0;text-align:center;color:var(--soft);font-size:14px;word-break:keep-all}
+.fh{max-width:1080px;margin:8px auto 0;padding:0 14px;color:var(--soft);font-size:14px;word-break:keep-all}
 .gr{color:#1fa64a}
 .only .c:not(.w){display:none}
 .bs{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
@@ -59,9 +61,35 @@ footer a{color:inherit}
 .yt{position:relative;display:block;color:#fff;border-radius:18px;overflow:hidden;background:#1b1330;text-decoration:none}
 .yt img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.yt i{position:absolute;left:50%;top:44%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#d43a78;font:26px/64px sans-serif;text-align:center;text-indent:4px}
 .yt b,.yt small{display:block;padding:0 14px;color:#fff;font-size:16px;line-height:1.35}.yt b{padding-top:10px}.yt small{padding-bottom:11px;opacity:.75;font-size:13px}.yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
-#stories{max-width:720px;margin:0 auto;padding:0 12px 32px}#stories h2{margin:0 4px 10px;font-size:20px}#stories>div{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
-.f a{border:2px solid var(--line);border-radius:999px;padding:9px 18px;background:var(--card);font-weight:700;font-size:15px;line-height:1.2;color:inherit;text-decoration:none}
-.app #stories,.only+#stories{display:none}
+
+#soon{position:relative;max-width:1080px;margin:6px auto 0;overflow:hidden;background:#0b1a26;color:#eef4f3;cursor:pointer;isolation:isolate}
+#soon .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:drift 26s ease-in-out infinite alternate}
+#soon:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,18,28,.86) 0,rgba(7,18,28,.62) 34%,rgba(7,18,28,0) 62%),linear-gradient(0deg,rgba(7,18,28,.6) 0,rgba(7,18,28,0) 40%)}
+#soon .sign{position:absolute;top:-4px;left:44px;width:300px;height:auto;transform-origin:50% 0;animation:sway 6s ease-in-out infinite alternate;filter:drop-shadow(0 10px 12px rgba(0,0,0,.45))}
+#soon .in{width:min(520px,52%);padding:214px 0 34px 44px}
+#soon.out .in{padding-top:120px}
+#soon h2{margin:0 0 0 -8px}#soon h2 img{display:block;width:min(400px,100%);height:auto}
+#soon p{margin:10px 0 0;font-size:17px;line-height:1.5;word-break:keep-all;text-wrap:balance}
+#soon .go{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:14px 24px 14px 18px;border:0;border-radius:999px;background:#d8f0ea;color:#0b2530;font-family:inherit;font-weight:700;font-size:17px;line-height:1.2;cursor:pointer}
+#soon .go svg{width:22px;height:22px}#soon .go small{font-weight:600;font-size:14px;opacity:.7}
+#soon ul{display:flex;gap:22px;margin:20px 0 0;padding:0;list-style:none;font-size:14px;color:#b9cdd0}#soon li b{display:block;font-size:22px;line-height:1.2;color:#eef4f3}
+#soon .on{margin-top:14px;font-size:14px;color:#b9cdd0}
+#soon .bs{gap:10px;margin-top:14px}#soon a.b{width:auto;height:48px;padding:0 18px;gap:8px;border-radius:14px;background:#fff;color:#111;font-size:15px}
+@keyframes drift{to{transform:scale(1.05)}}@keyframes sway{from{transform:rotate(-1.3deg)}to{transform:rotate(1.3deg)}}
+@media (min-width:1100px){#soon{border-radius:24px}}
+@media (max-width:700px){#soon{margin-top:2px}#soon .art{height:150vw;object-position:50% 74%}
+#soon:before{background:linear-gradient(180deg,rgba(7,18,28,0) 112vw,rgba(7,18,28,.8) 136vw,#0b1a26 149vw)}
+#soon .sign{left:8px;width:49vw}#soon .in,#soon.out .in{width:auto;padding:125vw 20px 26px;text-align:center}
+#soon h2{margin:0}#soon h2 img{width:min(78vw,360px);margin:0 auto}#soon p{font-size:16px}#soon ul{justify-content:center}#soon .bs{justify-content:center}}
+@media (prefers-reduced-motion:reduce){#soon .art,#soon .sign{animation:none}}
+.hd{max-width:1080px;margin:30px auto 0;padding:0 14px}.hd h2{margin:0;font-size:24px;letter-spacing:-.4px}.hd p{margin:2px 0 0;color:var(--soft);font-size:14px}
+#stories .ks{max-width:1080px;margin:0 auto;padding:12px 12px 0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr))}
+.k{display:flex;flex-direction:column;background:var(--card);border:2px solid var(--line);border-radius:22px;overflow:hidden}
+.k .yt{border-radius:0;display:grid;grid-template-columns:1fr auto;align-items:center}.k .yt img,.k .yt iframe{grid-column:1/-1}.k .yt i{top:50%;margin-top:-32px}.k .yt b{padding:11px 0 11px 14px;font-size:15px}.k .yt small{padding:11px 14px}
+.k .pic{display:block;position:relative}.k .pic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.k .pic span{position:absolute;left:14px;top:14px;padding:8px 16px;border-radius:999px;background:#ff6fa8;color:#fff;font-weight:700;font-size:15px}
+.k .r{display:flex;gap:12px;padding:14px 14px 0}.k .r img{width:64px;height:64px;border-radius:16px;flex:none}.k h3{margin:0;font-size:20px;line-height:1.25}.k .r p{margin:3px 0 0;color:var(--soft);font-size:14px;line-height:1.45;word-break:keep-all}
+.k .bs{gap:8px;margin:auto 0 0;padding:14px}.k .b{width:auto;height:46px;padding:0 16px;gap:8px;border-radius:14px;font-size:15px}.k .b.gp,.k .b.as{flex:1 1 auto;background:#d43a78;color:#fff}.k .b.gp svg{background:#fff;border-radius:6px;padding:3px;width:24px;height:24px}
+.app #soon,.app #stories,.app .hd,.app header>a{display:none}
 /* ?app=1: the page inside our own games. Only games this phone's store has; no web games, clips or outside links. */
 .app .f,.app .fh,.app .b.pl,.app footer,.app header p,.app header img,.app .b.v,.app [data-page],.app.ios .gp,.app.ios .c[data-as=""],.app.and .as,.app.and .c[data-gp=""]{display:none}
 .app header{padding-top:14px}
@@ -82,11 +110,27 @@ footer a{color:inherit}
 </svg>
 <header>
 <img src="icons/ggomdolgame.png" alt="">
-<h1>Ggomdol Games</h1>
-<p>41 free cute little games, made by one person</p>
-<p lang="ko">혼자 만드는 귀여운 꼼돌이 게임 · 전부 무료</p>
+<div><h1>Ggomdol Games</h1>
+<p>41 free games, made by one person</p></div>
+<a href="ko/" lang="ko">한국어</a>
 </header>
-<div class="f" role="group" aria-label="Show"><button type="button" aria-pressed="true">All 41</button><button type="button" aria-pressed="false"><svg class="gi" aria-hidden="true"><use href="#pl"/></svg> Play now 10</button><a href="#stories">▶ Stories 3</a></div>
+<section id="soon" data-film="/film/sea/" data-l="en" data-n="Voyage 1522: The Erased Isle">
+<picture><source media="(max-width:700px)" srcset="hero/sea-tall.webp"><img class="art" src="hero/sea-wide.webp" alt="" fetchpriority="high"></picture>
+<img class="sign" src="hero/sea-sign-en.webp" alt="Coming soon" width="600" height="360"><div class="in"><h2><img src="hero/sea-logo-en.webp" alt="Voyage 1522: The Erased Isle" width="800" height="142"></h2>
+<p>Someone scratched an island off the chart. Be one of twelve captains and sail to find it.</p>
+<button class="go" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.600v14.800c0 .9 1 1.400 1.700.9l11-7.400c.7-.4.7-1.400 0-1.800l-11-7.400C8 3.200 7 3.700 7 4.600z"/></svg>Watch the trailer <small>30 sec</small></button>
+<ul><li><b>12</b>captains</li><li><b>116</b>ports</li><li><b>153</b>villages</li></ul>
+<p class="on">Coming to Android and iPhone</p></div>
+</section>
+<section id="stories"><div class="hd"><h2>Big adventures</h2><p>Tap a film and it plays right here.</p></div>
+<div class="ks">
+<article class="k" data-v="videos/45.mp4" data-n="Water Rush"><a class="yt" href="https://www.youtube.com/watch?v=ji-Eog726WU" data-y="ji-Eog726WU"><img src="icons/film-ji-Eog726WU.jpg" alt="" width="640" height="360" loading="lazy"><i aria-hidden="true">▶</i><b>No Time to Save Both</b><small>Story film · 6 min</small></a><div class="r"><a href="water/"><img src="icons/water.png" alt="" width="64" height="64" loading="lazy"></a><div><h3>Water Rush</h3><p>Hordes of fire fill the road. Aim the water, build your gear, wash out bosses!</p></div></div><div class="bs"><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.water" aria-label="Water Rush, Google Play"><svg aria-hidden="true"><use href="#gp"/></svg>Google Play</a><button class="b v" type="button"><svg aria-hidden="true"><use href="#v"/></svg>Gameplay</button></div></article>
+<article class="k" data-v="videos/44.mp4" data-n="Cloud Whale Village"><a class="yt" href="https://www.youtube.com/watch?v=iPNUlnt93tM" data-y="iPNUlnt93tM"><img src="icons/film-iPNUlnt93tM.jpg" alt="" width="640" height="360" loading="lazy"><i aria-hidden="true">▶</i><b>The Song With One Line Missing</b><small>Story film · 9 min</small></a><div class="r"><a href="whale/"><img src="icons/whale.png" alt="" width="64" height="64" loading="lazy"></a><div><h3>Cloud Whale Village</h3><p>Build a village on a flying whale. Tilt it with tiny villagers, cross the sky!</p></div></div><div class="bs"><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.whale" aria-label="Cloud Whale Village, Google Play"><svg aria-hidden="true"><use href="#gp"/></svg>Google Play</a><button class="b v" type="button"><svg aria-hidden="true"><use href="#v"/></svg>Gameplay</button></div></article>
+<article class="k" data-v="videos/42.mp4" data-n="Piggyback Adventure"><a class="yt" href="https://www.youtube.com/watch?v=2yrTDSI-tdk" data-y="2yrTDSI-tdk"><img src="icons/film-2yrTDSI-tdk.jpg" alt="" width="640" height="360" loading="lazy"><i aria-hidden="true">▶</i><b>The Day the Star Lamps Went Out</b><small>Story film · 6 min</small></a><div class="r"><a href="piggyback/"><img src="icons/piggyback.png" alt="" width="64" height="64" loading="lazy"></a><div><h3>Piggyback Adventure</h3><p>Stack your friends and explore a cozy felt world with no fighting at all!</p></div></div><div class="bs"><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.piggyback" aria-label="Piggyback Adventure, Google Play"><svg aria-hidden="true"><use href="#gp"/></svg>Google Play</a><button class="b v" type="button"><svg aria-hidden="true"><use href="#v"/></svg>Gameplay</button></div></article>
+<article class="k" data-v="" data-n="100-Year Village"><a class="pic" href="village/"><img src="hero/village-en.jpg" alt="" width="1024" height="500" loading="lazy"><span>Coming soon</span></a><div class="r"><a href="village/"><img src="icons/village.png" alt="" width="64" height="64" loading="lazy"></a><div><h3>100-Year Village</h3><p>Two friends, one empty land, a hundred years. Your choices become their story.</p></div></div><div class="bs"><a class="b" href="village/">About the game</a></div></article>
+</div></section>
+<div class="hd" id="all"><h2>All games</h2></div>
+<div class="f" role="group" aria-label="Show"><button type="button" aria-pressed="true">All 41</button><button type="button" aria-pressed="false"><svg class="gi" aria-hidden="true"><use href="#pl"/></svg> Play now 10</button></div>
 <p class="fh"><span class="gr"><svg class="gi" aria-hidden="true"><use href="#pl"/></svg></span> starts the game right here. No install, no sign-up.</p>
 <main>
 <div class="c" data-gp="" data-as="" data-v="" data-page="village/"><img src="icons/village.png" alt="" width="96" height="96"><div class="t"><b>100-Year Village</b><span lang="ko">백 년 마을 꼼돌</span><div class="bs"><a class="b soon" href="village/">Coming soon</a></div></div></div>
@@ -132,30 +176,30 @@ footer a{color:inherit}
 <div class="c" data-gp="https://play.google.com/store/apps/details?id=ggomdol.game.lunchbox" data-as="https://apps.apple.com/app/id6839937871" data-v="videos/11.mp4"><img src="icons/lunchbox.png" alt="" width="96" height="96" loading="lazy"><div class="t"><b>Yummy Lunch Puzzle</b><span lang="ko">냠냠 도시락 퍼즐 꼼돌</span><div class="bs"><button class="b v" type="button" aria-label="Watch Yummy Lunch Puzzle" title="Video"><svg aria-hidden="true"><use href="#v"/></svg></button><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.lunchbox" aria-label="Yummy Lunch Puzzle on Google Play" title="Google Play"><svg aria-hidden="true"><use href="#gp"/></svg></a><a class="b as" href="https://apps.apple.com/app/id6839937871" aria-label="Yummy Lunch Puzzle on the App Store" title="App Store"><svg aria-hidden="true"><use href="#as"/></svg></a></div></div></div>
 <div class="c w" data-gp="https://play.google.com/store/apps/details?id=ggomdol.game.ggomdolgame" data-as="https://apps.apple.com/app/id6839071299" data-v="videos/01.mp4 videos/04.mp4 videos/07.mp4"><img src="icons/ggomdolgame.png" alt="" width="96" height="96" loading="lazy"><div class="t"><b>Squishy Tower</b><span lang="ko">말랑 타워 꼼돌</span><div class="bs"><a class="b pl" href="tower/" aria-label="Play Squishy Tower in the browser" title="Play"><svg aria-hidden="true"><use href="#pl"/></svg></a><button class="b v" type="button" aria-label="Watch Squishy Tower" title="Video"><svg aria-hidden="true"><use href="#v"/></svg></button><a class="b gp" href="https://play.google.com/store/apps/details?id=ggomdol.game.ggomdolgame" aria-label="Squishy Tower on Google Play" title="Google Play"><svg aria-hidden="true"><use href="#gp"/></svg></a><a class="b as" href="https://apps.apple.com/app/id6839071299" aria-label="Squishy Tower on the App Store" title="App Store"><svg aria-hidden="true"><use href="#as"/></svg></a></div></div></div>
 </main>
-<section id="stories"><h2>Story films</h2><div><a class="yt" href="https://www.youtube.com/watch?v=ji-Eog726WU" data-y="ji-Eog726WU"><img src="icons/film-ji-Eog726WU.jpg" alt="" width="640" height="360" loading="lazy"><i aria-hidden="true">▶</i><b>No Time to Save Both</b><small>6 min</small></a><a class="yt" href="https://www.youtube.com/watch?v=iPNUlnt93tM" data-y="iPNUlnt93tM"><img src="icons/film-iPNUlnt93tM.jpg" alt="" width="640" height="360" loading="lazy"><i aria-hidden="true">▶</i><b>The Song With One Line Missing</b><small>9 min</small></a><a class="yt" href="https://www.youtube.com/watch?v=2yrTDSI-tdk" data-y="2yrTDSI-tdk"><img src="icons/film-2yrTDSI-tdk.jpg" alt="" width="640" height="360" loading="lazy"><i aria-hidden="true">▶</i><b>The Day the Star Lamps Went Out</b><small>6 min</small></a></div></section>
-<script>document.querySelectorAll('.yt').forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||a.querySelector('iframe'))return;e.preventDefault();
-var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.y+'?autoplay=1&playsinline=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=a.querySelector('b').textContent;
-f.referrerPolicy='strict-origin-when-cross-origin';a.querySelector('img').replaceWith(f);a.querySelector('i').remove()})})</script>
 <dialog id="d" aria-labelledby="dn"><div class="p">
 <b id="dn"></b><button class="x" type="button" aria-label="Close">✕</button>
 <video playsinline controls preload="none"></video>
 <div class="bs"></div>
 </div></dialog>
+<script>document.querySelectorAll('.yt').forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||a.querySelector('iframe'))return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.y+'?autoplay=1&playsinline=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title=a.querySelector('b').textContent;
+f.referrerPolicy='strict-origin-when-cross-origin';a.classList.add('on');a.querySelector('img').replaceWith(f);a.querySelector('i').remove()})})</script>
 <nav class="all" aria-label="All Ggomdol games"><a href="water/">Water Rush</a> · <a href="whale/">Cloud Whale Village</a> · <a href="piggyback/">Piggyback Adventure</a> · <a href="echo/">Time Echo Puzzle</a> · <a href="swing/">Rope Swing Hook</a> · <a href="photo/">Cute Photo Safari</a> · <a href="rules/">Rule Land Puzzle</a> · <a href="paper/">Paper Fold Puzzle</a> · <a href="scooter/">Food Delivery Drift</a> · <a href="roll/">Sticky Ball Rolling</a> · <a href="castle/">Cookie Castle Smash</a> · <a href="land/">Land Grab Game</a> · <a href="garden/">Garden Solitaire</a> · <a href="jelly/">Jelly Pop Match 3</a> · <a href="escape/">Escape Room Puzzles</a> · <a href="snowball/">Snowball Tactics</a> · <a href="detective/">Little Detective</a> · <a href="cards/">Card Quest Roguelike</a> · <a href="snack/">Snack Sneak Stealth</a> · <a href="golf/">Cute Mini Golf</a> · <a href="claw/">Claw Machine Game</a> · <a href="fishing/">Cute Fishing Pond</a> · <a href="yarn/">Yarn Unravel Puzzle</a> · <a href="repair/">Fix-It Repair Shop</a> · <a href="marble/">Marble Brick Breaker</a> · <a href="fossil/">Fossil Dig Explorers</a> · <a href="star/">Star Tower Defense</a> · <a href="bubble/">Bubble Rescue</a> · <a href="shop/">Corner Shop Tycoon</a> · <a href="balloon/">Floaty Balloon Game</a> · <a href="gift/">Gift Wrap Roll Puzzle</a> · <a href="train/">Choo-Choo Train</a> · <a href="twins/">Twin Maze Puzzle</a> · <a href="paint/">Paint Shop Color Mix</a> · <a href="treasure/">Treasure Island Logic</a> · <a href="parade/">Big Parade Puzzle</a> · <a href="slide/">Ice Slide Puzzle</a> · <a href="spot/">Spot the Difference</a> · <a href="sportsday/">Sports Day Games</a> · <a href="lunchbox/">Yummy Lunch Puzzle</a> · <a href="squishy-tower/">Squishy Tower</a></nav>
 <footer><a href="ko/" lang="ko">한국어</a> · <a href="/">GGOMDOL</a><br><a href="https://www.youtube.com/@ggomdol_games">YouTube</a> · <a href="https://www.instagram.com/ggondori80/">Instagram</a> · <a href="https://www.tiktok.com/@ggomdol">TikTok</a></footer>
 <script>
 // The clip plays on this page, with the store buttons right under it.
 var d=document.getElementById('d'),vid=d.querySelector('video');
+var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 function show(c){
   var list=c.dataset.v.split(' '),i=0,bs=d.querySelector('.bs');
   function play(){vid.src=list[i];var p=vid.play();if(p)p.catch(function(){});}
-  d.querySelector('b').textContent=c.querySelector('b').textContent;
+  d.querySelector('b').textContent=c.dataset.n||c.querySelector('b').textContent;
   bs.textContent='';
   if(list.length>1){
     var n=document.createElement('button');n.className='b v';n.type='button';n.textContent='Next';
     n.onclick=function(){i=(i+1)%list.length;play();};bs.appendChild(n);
   }
-  c.querySelectorAll('a.b').forEach(function(a){bs.appendChild(a.cloneNode(true));});
+  c.querySelectorAll('a.gp,a.as,a.pl').forEach(function(a){a=a.cloneNode(true);a.lastChild.nodeType===3&&a.lastChild.remove();bs.appendChild(a);});
   d.showModal();play();
 }
 d.addEventListener('click',function(e){if(e.target===d||e.target.closest('.x'))d.close();});
@@ -165,8 +209,21 @@ var fs=document.querySelectorAll('.f button');
 function only(on){document.querySelector('main').classList.toggle('only',on);fs.forEach(function(b,i){b.setAttribute('aria-pressed',String((i===1)===on))})}
 fs.forEach(function(b,i){b.addEventListener('click',function(){only(i===1)})});
 if(fs.length&&location.hash==='#now'&&!/^app/.test(document.documentElement.className))only(true);
+// The banner: a tap anywhere plays the trailer, in the visitor's own language when there is one.
+var soon=document.getElementById('soon'),bigs=[].slice.call(document.querySelectorAll('.k'));
+if(soon){
+  var l=soon.dataset.l,nl=(navigator.language||'').slice(0,2);
+  if(l==='en'&&/^(ja|zh|de|fr|es|pt)$/.test(nl))l=nl;
+  soon.dataset.v=soon.dataset.film+l+'.mp4';
+  soon.addEventListener('click',function(e){if(!e.target.closest('a'))show(soon)});
+  bigs.push(soon);
+}
+bigs.forEach(function(k){
+  var g=k.querySelector('a.gp'),a=k.querySelector('a.as'),v=k.querySelector('.v');
+  if(g&&a)(ios?g:/Android/.test(navigator.userAgent)?a:{remove:function(){}}).remove();
+  if(v)v.addEventListener('click',function(){show(k)});
+});
 // A tap anywhere on a card goes to the store of this phone.
-var ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 document.querySelectorAll('.c').forEach(function(c){
   var as=c.dataset.as,gp=c.dataset.gp;
   if(ios&&as){var g=c.querySelector('.gp');if(g)g.remove();}
