@@ -8,6 +8,8 @@
 
 ## 게임
 
+- **[대항해 1522: 지워진 섬](https://80psh0601.github.io/play/ko/voyage1522/)** · 곧 나와요 — 꼼돌 게임즈가 만든 가장 큰 게임. 열두 선장의 한평생을 그린 항해 이야기
+  - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_sea/privacy>
 - **[백 년 마을 꼼돌](https://80psh0601.github.io/play/ko/village/)** · 곧 나와요 — 둘이서 시작해, 고르는 대로 달라지는 백 년의 이야기
   - 개인정보 처리방침: <https://80psh0601.github.io/ggomdol_village/privacy>
 - **[워터 러시 꼼돌](https://80psh0601.github.io/play/ko/water/)** — 밀려오는 불 떼를 물로 꺼라! 소방대원 꼼돌들의 물 소방 액션
